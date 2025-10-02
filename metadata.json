@@ -1,0 +1,5 @@
+
+{
+  "name": "Interactive Cutting Layout Optimizer",
+  "description": "A web-based tool to visualize and optimize cutting layouts for materials like MDF. Users can simulate a packing process and then manually adjust the results by dragging and dropping parts between different material sheets for fine-tuning."
+}
